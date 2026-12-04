@@ -1,0 +1,39 @@
+SEGUNDO AVANCE - CREDENCIALES Y ACCESOS
+Sistema de Gestión para Tienda de Abarrotes
+Equipo: Del Valle Hernández Josué, Huerta Vazquez Ilda Mariel, Martín León Josué David, Zuñiga Bolaños Diego Samuel
+Grupo: 7CM2
+
+(Rellena los datos entre corchetes con los de tu proyecto en Supabase y Render.
+ Este archivo contiene contraseñas: NO lo subas al repositorio, solo a Moodle.)
+
+1. BASE DE DATOS EN LA NUBE (Supabase - PostgreSQL)
+   Plataforma ....... Supabase
+   Host ............. [aws-0-xxxx.pooler.supabase.com]   (Session pooler)
+   Puerto ........... [5432]
+   Base de datos .... postgres
+   Usuario .......... [postgres.xxxxxxxxxxxxxxxx]
+   Contraseña ....... [contraseña de la base de datos]
+   Cadena JDBC ...... jdbc:postgresql://[host]:5432/postgres?sslmode=require
+   Tablas ........... categorias, proveedores, productos, clientes, empleados,
+                      metodos_pago, ventas, detalle_venta, archivos
+
+2. API DESPLEGADA (Render)
+   URL base ......... [https://xxxx.onrender.com]
+   Swagger UI ....... [https://xxxx.onrender.com/swagger-ui.html]
+   Estado ........... [https://xxxx.onrender.com/api/estado]
+   Nota ............. El servicio gratuito se duerme tras 15 min sin uso;
+                      la primera petición puede tardar cerca de 1 minuto.
+
+3. AUTENTICACIÓN DEL API
+   El API no tiene autenticación en este avance (el login y los roles se
+   desarrollan en avances posteriores), por lo que no se requiere usuario
+   ni contraseña para probar los endpoints.
+
+4. CORREO DE PRUEBA (Mailtrap)
+   Los correos que envía el API se reciben en la bandeja de Mailtrap:
+   Cuenta/Inbox ..... [correo con el que creaste Mailtrap]
+   Contraseña ....... [contraseña de Mailtrap, solo si el profesor necesita revisar la bandeja]
+
+5. CÓDIGO FUENTE
+   Repositorio ...... [https://github.com/usuario/pos-abarrotes-api]
+   (Si es privado, compartido con el docente.)
